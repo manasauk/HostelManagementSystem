@@ -13,19 +13,23 @@ https://github.com/user-attachments/assets/bca90b74-4f9d-40f3-94d0-3f9f906ce1b7
 
 
 
+
 ## Project Output Screenshots
 
 ### 1. Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](output/dashboard.png)
 
 ### 2. Add Student
-![Add Student](screenshots/add-student.png)
+![Add Student](output/add-student.png)
 
 ### 3. Update Student
-![Update Student](screenshots/update-student.png)
+![Update Student](output/update.png)
 
 ### 4. Delete Student
-![Delete Student](screenshots/delete-student.png)
+![Delete Student](output/delete.png)
 
 ### 5. Reports
-![Reports](screenshots/reports.png)
+![Reports](output/reports.png)
+
+### 6. Room Occupants
+![Room Occupants](output/room-occupants.png)
